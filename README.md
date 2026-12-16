@@ -79,7 +79,8 @@ importante es el modelo. **La lista completa, con lo que debes revisar antes de 
 | Condensadores | 100 nF cerámicos + 10 µF electrolítico | 2–3 + 1 |
 | Batería | Placa para 2 baterías 18650 con protección + 2 baterías 18650 iguales | 1 + 2 |
 | Interruptor | 2 pines, 1 A o más | 1 |
-| Caja del aparato | Caja de plástico para proyectos | 1 |
+| Caja del aparato | Caja de plástico para proyectos, unos 15 × 10 × 7 cm | 1 |
+| Ventilador *(opcional)* | 25 mm, 5 V | 1 |
 | Cables | Dupont + cable de 22 AWG rojo y negro | 1 juego |
 | Zumbador *(opcional)* | Zumbador pasivo | 1 |
 | Tarjeta microSD *(opcional)* | 32 GB o menos | 1 |
@@ -177,16 +178,47 @@ dudas, sácale una foto y pásasela a tu IA junto con el dibujo.
 
 ## Montaje en la caja
 
-Mi caja tiene dos compartimentos: en uno va la electrónica y en el otro una cámara cerrada
-con el sensor. La bomba aspira por la sonda y lleva el aire a esa cámara. La pantalla va en la
-tapa, con su caja acrílica.
+Cuando todo funciona sobre la mesa, lo metes en la caja. Yo usé una de **15 × 10 cm y 6 cm de profundidad**. Entra
+todo, pero justo: si compras una, mejor de **7 cm** de profundidad, para trabajar con más espacio.
 
-- Fija las piezas con tornillos y separadores, cinta doble cara o cola caliente. **Nada de silicona dentro de la
-  caja:** daña el sensor.
-- Deja a mano el interruptor y el conector de carga de la placa de baterías.
-- Mantén el sensor lejos del agua: la humedad y la condensación dentro de la cámara le quitan sensibilidad.
+![Montaje en la caja](esquemas/09-montaje-en-la-caja.png)
 
-*Pronto: el dibujo de la caja por dentro y el del camino del aire.*
+### La tapa: la pantalla
+
+- La pantalla va en el marco acrílico, que son dos piezas: una delantera, con la ventana, y una trasera, que la
+  protege por detrás. **La pantalla va en medio, como un sándwich**, y los cuatro tornillos lo aprietan todo.
+- Antes de montarlo, quítale al acrílico el papel protector.
+- En la tapa cortas una ventana del tamaño de la parte visible de la pantalla. La medida está en el dibujo, pero
+  **mide tu marco antes de cortar**.
+
+### El fondo: la cámara, la bomba y el calor
+
+- **La cámara del sensor va en una esquina**, bien cerrada, con su entrada y su salida. **La salida va directo
+  afuera**, por un agujero propio.
+- La bomba, cerca de la entrada de la sonda.
+- Pega lo que haga falta con **cola caliente, nunca con silicona**: la silicona daña el sensor.
+- El sensor es lo que más se calienta: **las baterías van en la esquina contraria**.
+- Ninguna placa apoyada encima de otra: cada una **sobre separadores de plástico**.
+- En una pared lateral haz **dos filas de agujeros de ventilación, una abajo y otra arriba**: el aire fresco entra
+  por abajo y el caliente sale por arriba.
+- *Opcional:* ahí puedes poner un ventilador pequeño, de 25 mm y 5 V, conectado después del interruptor.
+
+> **Así lo hice yo:** el aire que salía del sensor pasaba por dentro de la caja y ventilaba la electrónica.
+> Funciona, pero el aire que sale del suelo viene húmedo, y esa humedad no le hace bien a las placas. Por eso,
+> mejor que salga directo.
+
+### Los agujeros de afuera
+
+La entrada de la sonda, la salida del aire, el interruptor y el acceso al conector de carga de las baterías, para
+cargarlas sin abrir la caja. Cierras, y listo.
+
+### El camino del aire
+
+La sonda aspira, la bomba empuja el aire a la cámara del sensor y el aire sale por un agujero de la cámara.
+
+![Camino del aire](esquemas/10-camino-del-aire.png)
+
+![Animación del camino del aire](esquemas/10b-animacion-camino-del-aire.gif)
 
 ## Qué hay en este repositorio
 
@@ -270,6 +302,9 @@ Para cargarla hay dos caminos:
   el cero.
 
 ## La prueba y la seguridad
+
+**La sonda es solo para aire: nunca aspires agua ni barro.** Si entra líquido, daña la bomba, y la humedad le
+quita sensibilidad al sensor.
 
 **Para probar el tuyo, usa gas trazador:** la mezcla de 95 % nitrógeno y 5 % hidrógeno de un proveedor de gases.
 Esa mezcla no es inflamable. Nunca hidrógeno puro. Y úsalo en un lugar ventilado.

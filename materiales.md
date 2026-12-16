@@ -176,7 +176,9 @@ Estas resistencias solo hacen falta si armas la versión recomendada, con el sen
 - **Cantidad:** 1.
 - **Para qué sirve:** guarda todo. La mía tiene dos compartimentos: uno para la electrónica y otro para la cámara
   del sensor, adonde la bomba lleva el aire.
-- **Revisa antes de comprar:** las medidas interiores. Tienen que caber la placa de la batería con las dos 18650,
+- **Revisa antes de comprar:** las medidas interiores. La mía mide 15 × 10 × 6 cm y entra todo, pero justo: si
+  compras una, mejor de 7 cm de profundidad. Las medidas de cada pieza están en el dibujo
+  [09-montaje-en-la-caja](esquemas/09-montaje-en-la-caja.png). Tienen que caber la placa de la batería con las dos 18650,
   el ESP32, la bomba y el sensor, y la tapa tiene que recibir la pantalla con su caja acrílica.
 - **Ojo:** **nada de silicona dentro de la caja: daña el sensor.** Fija las piezas con tornillos y separadores, cinta doble
   cara o cola caliente (no silicona).

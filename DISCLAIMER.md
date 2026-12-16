@@ -35,6 +35,8 @@ cómo funciona la detección con gas trazador.
 - **Nunca con gas de cocina ni con gases inflamables.** Dentro de la caja hay una bomba con un motor que hace
   pequeñas chispas, y electrónica sin ninguna protección contra explosiones. Si aspiras un gas inflamable, pasa
   justo por donde salta la chispa.
+- **La sonda es solo para aire.** Nunca aspires agua ni barro: el líquido daña la bomba y la humedad le quita
+  sensibilidad al sensor.
 - **Las baterías.** Las baterías de litio 18650 pueden calentarse, inflarse o incendiarse si se golpean, se
   perforan, se ponen en corto o se cargan mal. Usa una placa para dos baterías con protección, pero no dependas
   solo de ella: usa dos baterías iguales (mismo modelo y mismo lote), ponlas con la polaridad que marca la placa,
