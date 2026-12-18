@@ -74,12 +74,12 @@ importante es el modelo. **La lista completa, con lo que debes revisar antes de 
 | Caja de la pantalla | Caja acrílica para Nextion de 3,5" (que sirva para la K035) | 1 |
 | Adaptador USB a serie | CP2102, 6 pines, con pin de +5V | 1 |
 | Bomba de aire | Mini bomba de 5 V, motor 370, que aspire | 1 |
-| Manguera y sonda | Manguera de PVC o PU (**no de silicona**) + tubo rígido | según tu sonda |
+| Manguera y sonda | Manguera de PVC o PU (**no de silicona**) + tubo de PVC de 20 mm + una botella de plástico | según tu sonda |
 | Resistencias | 100 kΩ y 150 kΩ, 1/4 W | 1 de cada |
 | Condensadores | 100 nF cerámicos + 10 µF electrolítico | 2–3 + 1 |
 | Batería | Placa para 2 baterías 18650 con protección + 2 baterías 18650 iguales | 1 + 2 |
-| Interruptor | 2 pines, 1 A o más | 1 |
-| Caja del aparato | Caja de plástico para proyectos, unos 15 × 10 × 7 cm | 1 |
+| Interruptor *(opcional)* | El de la placa de la batería sirve; si lo quieres más grande: 2 pines, 1 A o más | 0 o 1 |
+| Caja del aparato | Caja de plástico para proyectos: mejor unos 16 × 11 cm (en 15 × 10 × 6 entra, justo) | 1 |
 | Ventilador *(opcional)* | 25 mm, 5 V | 1 |
 | Cables | Dupont + cable de 22 AWG rojo y negro | 1 juego |
 | Zumbador *(opcional)* | Zumbador pasivo | 1 |
@@ -117,6 +117,10 @@ Al lado de cada pin de la ESP32 está su nombre escrito. El pin 34 dice **D34**;
 Los 5 V salen de los pines de la placa de baterías, pasan por el interruptor y se reparten en estrella: a la ESP32
 por el pin VIN, al sensor, a la pantalla y a la bomba. Todos los negativos, juntos. Un condensador de 10 µF en la
 entrada de 5 V y uno de 100 nF en los dos bornes de la bomba (quita el ruido del motor).
+
+**El interruptor:** la placa de baterías ya trae el suyo, y te puede servir. Con el multímetro, revisa que al
+apagarlo no salgan 5 V de los pines; queda dentro de la caja. Si quieres uno más grande, para prenderlo desde
+afuera, lo compras aparte y va en el cable de 5 V, como en el dibujo.
 
 **El cable USB a la computadora, solo para programar, y con las baterías desconectadas.**
 
@@ -179,9 +183,19 @@ dudas, sácale una foto y pásasela a tu IA junto con el dibujo.
 ## Montaje en la caja
 
 Cuando todo funciona sobre la mesa, lo metes en la caja. Yo usé una de **15 × 10 cm y 6 cm de profundidad**. Entra
-todo, pero justo: si compras una, mejor de **7 cm** de profundidad, para trabajar con más espacio.
+todo, pero justo. Si compras una, **mejor un poco más grande, de unos 16 × 11 cm**, sobre todo si por dentro tiene
+las columnitas de los tornillos en las esquinas. La altura no es problema.
 
 ![Montaje en la caja](esquemas/09-montaje-en-la-caja.png)
+
+La simulación a escala del fondo, con las medidas de cada pieza:
+
+![¿Cabe todo en 15 × 10 cm?](esquemas/14-caja-15x10.png)
+
+### Antes de pegar nada: un montaje de prueba
+
+Pon todas las piezas en la caja, sin fijarlas, con sus cables y la manguera, y cierra la tapa. Así ves que entra todo,
+los cables también. Después vas fijando pieza por pieza.
 
 ### La tapa: la pantalla
 
@@ -203,6 +217,15 @@ todo, pero justo: si compras una, mejor de **7 cm** de profundidad, para trabaja
   por abajo y el caliente sale por arriba.
 - *Opcional:* ahí puedes poner un ventilador pequeño, de 25 mm y 5 V, conectado después del interruptor.
 
+### La cámara del sensor: que el aire dé la vuelta
+
+El aire que entra no tiene que pegar directo en el sensor: lo enfría y la lectura cambia. Pon la entrada abajo, de
+costado, apuntando a la pared de la cámara. Así el aire da la vuelta alrededor del sensor, como un remolino, y sale
+arriba, por el lado contrario, por un agujero de 6 mm o más. Son recomendaciones: cada uno busca la mejor posición
+en su caja.
+
+![La cámara del sensor](esquemas/13-camara-del-sensor.png)
+
 > **Así lo hice yo:** el aire que salía del sensor pasaba por dentro de la caja y ventilaba la electrónica.
 > Funciona, pero el aire que sale del suelo viene húmedo, y esa humedad no le hace bien a las placas. Por eso,
 > mejor que salga directo.
@@ -220,6 +243,16 @@ La sonda aspira, la bomba empuja el aire a la cámara del sensor y el aire sale 
 
 ![Animación del camino del aire](esquemas/10b-animacion-camino-del-aire.gif)
 
+### La sonda
+
+La mía es muy casera, pero funciona. Un tubo de PVC de 20 mm, como un bastón, y la manguera por dentro. En la punta,
+la parte de arriba de una botella de plástico: el pico encaja en el tubo y lo sujetas con cinta. Queda como una
+campana. La manguera llega hasta la boca de la botella y aspira el aire de adentro, sin tocar el suelo. Entre el
+aparato y el tubo dejas un tramo de manguera suelto, para moverte cómodo. Con una mano llevas el detector y con la
+otra el tubo, y vas recorriendo el piso, despacio.
+
+![La sonda](esquemas/15-sonda.png)
+
 ## Qué hay en este repositorio
 
 | Carpeta o archivo | Qué tiene |
@@ -228,7 +261,7 @@ La sonda aspira, la bomba empuja el aire a la cámara del sensor y el aire sale 
 | [`codigo/original-2023/`](codigo/original-2023/) | Mi programa original de 2023 (versión 2.0), como referencia |
 | [`nextion/`](nextion/) | Los dos diseños de la pantalla, listos para cargar: con logo (el del video) y sin logo (para ti) |
 | [`herramientas/`](herramientas/) | Un pequeño programa para cargar la pantalla desde Linux por el adaptador USB |
-| [`esquemas/`](esquemas/) | Todos los dibujos de las conexiones, en PNG y en SVG |
+| [`esquemas/`](esquemas/) | Todos los dibujos (conexiones, caja, cámara del sensor y sonda), en PNG y en SVG |
 | [`docs/guia-windows.md`](docs/guia-windows.md) | Guía paso a paso en Windows: Arduino IDE y Nextion Editor |
 | [`docs/guia-linux.md`](docs/guia-linux.md) | Guía paso a paso en Linux |
 | [`docs/por-que-asi.md`](docs/por-que-asi.md) | Por qué se recomienda cada cosa, con las fuentes |
@@ -314,10 +347,9 @@ y electrónica sin ninguna protección. Los detectores profesionales para gas de
 no pueda provocar una explosión. Este no. Si aspiras gas de cocina, ese gas pasa justo por donde salta la chispa.
 Solo gas trazador.
 
-**Cómo hice la prueba del video:** como no tenía gas trazador en el taller, usé un soplo mínimo de gas de
-encendedor, sin encenderlo, con un extintor al lado y en un lugar ventilado. Trabajo con gas desde hace años y tomé
-mis precauciones. **Tú no lo hagas así:** ese gas es inflamable, y además el fabricante del sensor avisa que el gas
-de encendedor lo puede dañar.
+**Cómo hice la prueba del video:** usé gas trazador, la mezcla de 95 % nitrógeno y 5 % hidrógeno. Lo solté en el
+ambiente y la bomba lo aspiró por la sonda. El índice subió hasta 305 y, cuando retiré el gas, bajó solo hasta casi
+cero.
 
 ## Límites
 

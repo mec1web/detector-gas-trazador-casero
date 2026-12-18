@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="Ubuntu, DejaVu Sans">
+<rect width="1920" height="1080" fill="#f4f7fb"/><rect width="1920" height="96" fill="#0b1220"/>
+<text x="60" y="62" font-size="40" font-weight="700" fill="#fff">Simulación: ¿cabe todo en 15 × 10 cm?</text>
+<text x="1860" y="62" font-size="24" fill="#8fb3ff" text-anchor="end">Vista de arriba, a escala · mm</text>
+<defs><marker id="m" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="24" refX="12" refY="12" orient="auto"><path d="M0,0 L24,12 L0,24z" fill="#16a34a"/></marker></defs>
+<rect x="210" y="190" width="840.0" height="560.0" rx="10" fill="#1f2937"/>
+<rect x="224.0" y="204.0" width="812.0" height="532.0" fill="#e5e7eb"/>
+<rect x="235.2" y="209.6" width="560.0" height="280.0" rx="6" fill="#1e3a8a" stroke="#0f172a" stroke-width="2"/>
+<rect x="392.0" y="237.6" width="364.0" height="103.6" rx="40" fill="#0f766e" opacity="0.9"/>
+<rect x="392.0" y="349.6" width="364.0" height="103.6" rx="40" fill="#0f766e" opacity="0.9"/>
+<text x="574.0" y="307.2" font-size="20" fill="#fff" text-anchor="middle" font-weight="600">18650</text>
+<text x="574.0" y="419.2" font-size="20" fill="#fff" text-anchor="middle" font-weight="600">18650</text>
+<g transform="translate(308.0,349.6) rotate(-90)"><text x="0" y="0" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">Placa doble</text><text x="0" y="22" font-size="15" fill="#fff" text-anchor="middle">100 × 50 · 21</text></g>
+<rect x="851.1999999999999" y="210.72" width="157.91999999999993" height="290.08" rx="6" fill="#111827" stroke="#0f172a" stroke-width="2"/>
+<text x="930.1599999999999" y="349.76" font-size="22" fill="#fff" text-anchor="middle" font-weight="700">ESP32</text>
+<text x="930.1599999999999" y="375.76" font-size="17" fill="#fff" text-anchor="middle" font-weight="400">28 × 52</text>
+<rect x="809.1999999999999" y="534.4" width="224.0" height="201.6" rx="6" fill="#7dd3fc" stroke="#0f172a" stroke-width="2"/>
+<text x="921.1999999999998" y="629.2" font-size="22" fill="#0f172a" text-anchor="middle" font-weight="700">Cámara</text>
+<text x="921.1999999999998" y="655.2" font-size="17" fill="#0f172a" text-anchor="middle" font-weight="400">40 × 36 · 31</text>
+<rect x="246.4" y="570.8" width="184.79999999999998" height="134.39999999999998" rx="10" fill="#9ca3af" stroke="#374151" stroke-width="2"/>
+<rect x="431.2" y="562.4" width="140.0" height="151.2" rx="8" fill="#f8fafc" stroke="#374151" stroke-width="2"/>
+<rect x="571.2" y="625.9599999999999" width="39.199999999999996" height="24.08" fill="#cbd5e1" stroke="#374151"/>
+<rect x="459.2" y="523.2" width="24.08" height="39.199999999999996" fill="#cbd5e1" stroke="#374151"/>
+<text x="358.4" y="646.0" font-size="20" fill="#0f172a" text-anchor="middle" font-weight="700">Bomba</text>
+<path d="M471.23999999999995 528.8 V523.2 Q471.23999999999995 517.5999999999999 453.6 517.5999999999999 H165.2" fill="none" stroke="#2563eb" stroke-width="23.519999999999996" stroke-linecap="round"/>
+<path d="M610.4 638.0 H809.1999999999999" fill="none" stroke="#16a34a" stroke-width="23.519999999999996"/>
+<path d="M929.5999999999999 736.0 V800.4" stroke="#16a34a" stroke-width="5" marker-end="url(#m)"/>
+<text x="190" y="513.5999999999999" font-size="22" fill="#2563eb" text-anchor="end" font-weight="600">entrada</text>
+<text x="190" y="539.5999999999999" font-size="22" fill="#2563eb" text-anchor="end" font-weight="600">de la sonda</text>
+<text x="929.5999999999999" y="851.5999999999999" font-size="22" fill="#16a34a" text-anchor="middle" font-weight="600">salida del aire</text>
+<circle cx="210.0" cy="355.2" r="11" fill="#f97316"/>
+<text x="190" y="363.2" font-size="22" fill="#0f172a" text-anchor="end" font-weight="600">carga USB-C</text>
+<circle cx="716.8" cy="750.0" r="11" fill="#f97316"/>
+<text x="716.8" y="851.5999999999999" font-size="22" fill="#0f172a" text-anchor="middle" font-weight="600">interruptor</text>
+<rect x="350.0" y="288.0" width="560.0" height="364.0" fill="none" stroke="#38bdf8" stroke-width="4" stroke-dasharray="18 10"/>
+<text x="630.0" y="970.4" font-size="19" fill="#0369a1" text-anchor="middle" font-weight="600">- - -  marco de la pantalla, en la tapa (100 × 65): debajo quedan ≈ 35 mm</text>
+<circle cx="246.4" cy="226.4" r="22.4" fill="#fecaca" fill-opacity="0.6" stroke="#dc2626" stroke-width="3" stroke-dasharray="6 4"/>
+<circle cx="1013.5999999999999" cy="226.4" r="22.4" fill="#fecaca" fill-opacity="0.6" stroke="#dc2626" stroke-width="3" stroke-dasharray="6 4"/>
+<circle cx="246.4" cy="713.6" r="22.4" fill="#fecaca" fill-opacity="0.6" stroke="#dc2626" stroke-width="3" stroke-dasharray="6 4"/>
+<circle cx="1013.5999999999999" cy="713.6" r="22.4" fill="#fecaca" fill-opacity="0.6" stroke="#dc2626" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="1110" y="170" font-size="25" fill="#0f172a" text-anchor="start" font-weight="700">Caja de 15 × 10 × 6 por fuera = 145 × 95 × 55 por dentro</text>
+<text x="1110" y="204" font-size="20" fill="#0f172a" text-anchor="start" font-weight="400">Las piezas, donde las pone el dibujo 9 del video.</text>
+<text x="1110" y="252" font-size="25" fill="#15803d" text-anchor="start" font-weight="700">Sin torres en las esquinas: entra.</text>
+<text x="1110" y="284" font-size="20" fill="#0f172a" text-anchor="start" font-weight="400">Entre piezas quedan 6 mm o más; a las paredes, 1 a 4 mm.</text>
+<text x="1110" y="314" font-size="20" fill="#0f172a" text-anchor="start" font-weight="400">Fondo ocupado: 70 %. Justo, como dice el video.</text>
+<text x="1110" y="362" font-size="25" fill="#b91c1c" text-anchor="start" font-weight="700">Con torres de los tornillos (en rojo):</text>
+<text x="1110" y="394" font-size="20" fill="#0f172a" text-anchor="start" font-weight="400">las 4 piezas de las esquinas chocan 4 mm con ellas.</text>
+<text x="1110" y="424" font-size="20" fill="#0f172a" text-anchor="start" font-weight="400">Hay que correrlas hacia el centro, y ya no sobra lugar.</text>
+<text x="1110" y="454" font-size="20" fill="#0f172a" text-anchor="start" font-weight="400">Si compras caja: unos 16 × 11 cm por fuera.</text>
+<text x="1110" y="502" font-size="25" fill="#0f172a" text-anchor="start" font-weight="700">La manguera de la entrada</text>
+<text x="1110" y="534" font-size="20" fill="#0f172a" text-anchor="start" font-weight="400">La boquilla de costado de la bomba mira a la placa:</text>
+<text x="1110" y="564" font-size="20" fill="#0f172a" text-anchor="start" font-weight="400">quedan 6 mm para doblar la manguera. Usa manguera blanda</text>
+<text x="1110" y="594" font-size="20" fill="#0f172a" text-anchor="start" font-weight="400">o un codo pequeño, y que no quede aplastada.</text>
+<text x="1110" y="624" font-size="20" fill="#0f172a" text-anchor="start" font-weight="400">Altura: nada pasa de 31 mm; bajo la pantalla quedan ≈ 35.</text>
+<text x="1110" y="672" font-size="25" fill="#1d4ed8" text-anchor="start" font-weight="700">Por eso: montaje de prueba, sin fijar nada.</text>
+<text x="960" y="1060" font-size="19" fill="#64748b" text-anchor="middle">Medidas: bomba = dibujo del fabricante (370) y medida en el video; placa = vendedor; ESP32 = medida; cámara y torres (Ø 8) = estimadas.</text>
+</svg>

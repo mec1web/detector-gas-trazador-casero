@@ -14,11 +14,11 @@ tienda. Antes de comprar, lee en cada pieza lo que dice «Revisa antes de compra
 | 5 | Adaptador USB a serie | CP2102, 6 pines | 1 |
 | 6 | Tarjeta microSD *(opcional)* | 32 GB o menos | 1 |
 | 7 | Bomba de aire | Mini bomba de 5 V, motor 370 | 1 |
-| 8 | Manguera y sonda | Manguera de PVC o PU (no de silicona) + tubo rígido | según tu sonda |
+| 8 | Manguera y sonda | Manguera de PVC o PU (no de silicona) + tubo de PVC de 20 mm + una botella de plástico | según tu sonda |
 | 9 | Resistencias *(para la versión recomendada, sensor a 5 V)* | 100 kΩ y 150 kΩ, 1/4 W | 1 de cada |
 | 9 | Condensadores | 100 nF cerámicos + 10 µF electrolítico | 2–3 + 1 |
 | 10 | Batería | Placa doble 18650 con protección (V8, USB-C) + 2 baterías 18650 iguales | 1 + 2 |
-| 11 | Interruptor | Interruptor de 2 pines | 1 (2 si quieres apagar la bomba aparte) |
+| 11 | Interruptor *(opcional)* | El de la placa de la batería sirve; uno de 2 pines si lo quieres más grande | 0 o 1 (+1 si quieres apagar la bomba aparte) |
 | 12 | Caja del aparato | Caja de plástico para proyectos | 1 |
 | 13 | Cables | Dupont + cable de 22 AWG rojo y negro | 1 juego |
 | 14 | Zumbador *(opcional)* | Zumbador pasivo | 1 |
@@ -95,16 +95,24 @@ tienda. Antes de comprar, lee en cada pieza lo que dice «Revisa antes de compra
   - que tenga **boquilla de aspiración** (entrada), además de la de salida: la bomba tiene que **aspirar** por la
     sonda. Busca «vacuum» o «de vacío» en el anuncio;
   - el consumo: las fichas de estas bombas dan hasta unos 500 mA a 5 V. La batería de la lista los aguanta.
+- **En la mía,** la entrada está al costado y la salida, al frente: de la salida, un tramo corto de manguera va a la
+  cámara del sensor. Así está en los dibujos [09](esquemas/09-montaje-en-la-caja.png) y
+  [10](esquemas/10-camino-del-aire.png).
 
 ## 8. Manguera y tubo de la sonda
 
-- **Modelo:** manguera flexible de **PVC** o de **poliuretano (PU)** y un tubo rígido (de metal) para la punta de la
-  sonda.
-- **Cantidad:** el largo que quieras para tu sonda, más un tramo corto de la bomba al sensor.
+- **Modelo:** manguera flexible de **PVC** o de **poliuretano (PU)**, un **tubo de PVC de 20 mm** (de los de
+  instalación) y la parte de arriba de una **botella de plástico**.
+- **Cantidad:** el largo de manguera que quieras para tu sonda, más un tramo corto de la bomba al sensor. El tubo,
+  del largo de un bastón.
 - **Para qué sirve:** llevar el aire desde la punta de la sonda hasta la bomba y la cámara del sensor.
+- **Así la hice yo:** la manguera pasa por dentro del tubo, que se usa como un bastón. En la punta va el pico de la
+  botella, encajado en el tubo y sujeto con cinta: queda como una campana. La manguera llega hasta la boca de la
+  botella y aspira el aire de adentro, sin tocar el suelo. Entre el aparato y el tubo dejas un tramo de manguera
+  suelto, para moverte cómodo: con una mano llevas el detector y con la otra el tubo. Dibujo:
+  [15-sonda](esquemas/15-sonda.png).
 - **Revisa antes de comprar:** **mide la boquilla de tu bomba**: el diámetro interior de la manguera tiene que
-  abrazarla sin fugas. El tubo rígido tiene que entrar justo en la manguera. Yo hice la boquilla de la sonda con
-  una botella cortada.
+  abrazarla sin fugas.
 - **Ojo:** **que no sea de silicona.** La silicona puede dañar el sensor (lo dice el fabricante del MQ-8), y el aire
   pasa por la manguera antes de llegar a él.
 
@@ -164,10 +172,13 @@ Estas resistencias solo hacen falta si armas la versión recomendada, con el sen
 
 ## 11. Interruptor
 
-- **Modelo:** interruptor de balancín (o de palanca) de **2 pines**, encendido/apagado.
-- **Cantidad:** 1. Pon un segundo si quieres apagar la bomba sin apagar el sensor (el sensor tarda minutos en
+- **La placa de la batería ya trae su interruptor, y te puede servir.** Con el multímetro, revisa que al apagarlo
+  no salgan 5 V de los pines. Queda dentro de la caja.
+- **Opcional:** si quieres uno más grande, para prenderlo desde afuera, lo compras aparte: interruptor de balancín (o
+  de palanca) de **2 pines**, encendido/apagado. Va en el cable de 5 V, a la salida de la placa de la batería (dibujo
+  [04-energia](esquemas/04-energia.png)).
+- **Cantidad:** 0 o 1. Pon otro si quieres apagar la bomba sin apagar el sensor (el sensor tarda minutos en
   calentarse).
-- **Para qué sirve:** cortar los 5 V a la salida de la placa de la batería, si el botón de la placa no los corta.
 - **Revisa antes de comprar:** que aguante **1 A o más** en corriente directa (los de «3 A 250 V» sobran).
 
 ## 12. Caja
@@ -176,9 +187,12 @@ Estas resistencias solo hacen falta si armas la versión recomendada, con el sen
 - **Cantidad:** 1.
 - **Para qué sirve:** guarda todo. La mía tiene dos compartimentos: uno para la electrónica y otro para la cámara
   del sensor, adonde la bomba lleva el aire.
-- **Revisa antes de comprar:** las medidas interiores. La mía mide 15 × 10 × 6 cm y entra todo, pero justo: si
-  compras una, mejor de 7 cm de profundidad. Las medidas de cada pieza están en el dibujo
-  [09-montaje-en-la-caja](esquemas/09-montaje-en-la-caja.png). Tienen que caber la placa de la batería con las dos 18650,
+- **Revisa antes de comprar:** las medidas interiores. La mía mide 15 × 10 × 6 cm por fuera y entra todo, pero
+  justo. Si compras una, **mejor de unos 16 × 11 cm**, sobre todo si por dentro tiene columnitas para los tornillos
+  en las esquinas: en la de 15 × 10, chocan unos 4 mm con las piezas de las esquinas. La altura no es problema: lo
+  más alto suma unos 48 mm de los 60. La simulación, a escala: [14-caja-15x10](esquemas/14-caja-15x10.png). Las
+  medidas de cada pieza están en el dibujo [09-montaje-en-la-caja](esquemas/09-montaje-en-la-caja.png).
+  Tienen que caber la placa de la batería con las dos 18650,
   el ESP32, la bomba y el sensor, y la tapa tiene que recibir la pantalla con su caja acrílica.
 - **Ojo:** **nada de silicona dentro de la caja: daña el sensor.** Fija las piezas con tornillos y separadores, cinta doble
   cara o cola caliente (no silicona).

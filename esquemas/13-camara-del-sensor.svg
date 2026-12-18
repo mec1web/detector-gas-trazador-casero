@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="Ubuntu, DejaVu Sans">
+<rect width="1920" height="1080" fill="#f4f7fb"/><rect width="1920" height="96" fill="#0b1220"/>
+<text x="60" y="62" font-size="40" font-weight="700" fill="#fff">La cámara del sensor: que el aire dé la vuelta</text>
+<text x="1860" y="62" font-size="24" fill="#8fb3ff" text-anchor="end">Recomendación · busca la posición en tu caja</text>
+<defs><marker id="f" markerUnits="userSpaceOnUse" markerWidth="26" markerHeight="26" refX="13" refY="13" orient="auto"><path d="M0,0 L26,13 L0,26z" fill="#2563eb"/></marker><marker id="g" markerUnits="userSpaceOnUse" markerWidth="26" markerHeight="26" refX="13" refY="13" orient="auto"><path d="M0,0 L26,13 L0,26z" fill="#16a34a"/></marker></defs>
+<text x="150" y="160" font-size="22" fill="#2563eb" font-weight="700" text-anchor="start">VISTA DE ARRIBA</text>
+<rect x="150" y="250" width="400" height="400" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="6"/>
+<circle cx="350.0" cy="450.0" r="105" fill="#9ca3af" stroke="#374151" stroke-width="4"/><circle cx="350.0" cy="450.0" r="80" fill="#cbd5e1" stroke="#64748b" stroke-width="3" stroke-dasharray="6 5"/>
+<text x="350.0" y="458.0" font-size="30" fill="#0f172a" font-weight="700" text-anchor="middle">MQ-8</text>
+<rect x="550" y="598" width="90" height="26" fill="#16a34a" opacity="0.8"/>
+<path d="M544 611 H510 Q502 611 502 620" fill="none" stroke="#16a34a" stroke-width="18"/>
+<polyline points="350.0,615.0 341.4,614.4 332.8,613.4 324.4,611.9 316.0,610.0 307.8,607.6 299.7,604.9 291.8,601.7 284.1,598.1 276.6,594.1 269.3,589.8 262.3,585.1 255.6,580.0 249.1,574.6 243.0,568.9 237.1,562.9 231.7,556.6 226.5,550.0 221.8,543.2 217.4,536.1 213.3,528.9 209.7,521.5 206.5,513.9 203.7,506.2 201.3,498.3 199.3,490.4 197.8,482.4 196.6,474.3 195.9,466.2 195.7,458.1 195.8,450.0 196.4,441.9 197.4,434.0 198.8,426.0 200.6,418.2 202.8,410.6 205.4,403.0 208.4,395.6 211.8,388.5 215.5,381.5 219.6,374.7 224.0,368.2 228.7,361.9 233.8,355.9 239.2,350.2 244.8,344.8 250.7,339.7 256.8,334.9 263.2,330.5 269.7,326.4 276.5,322.7 283.4,319.3 290.5,316.4 297.7,313.8 305.0,311.6 312.4,309.7 319.9,308.3 327.4,307.3 334.9,306.7 342.5,306.4 350.0,306.6 357.5,307.2 364.9,308.1 372.3,309.4 379.5,311.1 386.6,313.2 393.6,315.7 400.5,318.5 407.2,321.6 413.6,325.1 419.9,328.9 425.9,333.1 431.7,337.5 437.3,342.2 442.6,347.2 447.6,352.4 452.3,357.9 456.7,363.6 460.8,369.5 464.5,375.6 468.0,381.9 471.0,388.3 473.8,394.9 476.1,401.6 478.2,408.4 479.8,415.2 481.1,422.1 482.0,429.1 482.6,436.1 482.8,443.0 482.6,450.0 482.1,456.9 481.2,463.8 479.9,470.6 478.3,477.3 476.3,483.9 474.1,490.3 471.4,496.6 468.5,502.8 465.3,508.7 461.7,514.5 457.9,520.1 453.8,525.4 449.4,530.5 444.8,535.4 439.9,539.9 434.9,544.3 429.6,548.3 424.1,552.0 418.5,555.5 412.7,558.6" fill="none" stroke="#2563eb" stroke-width="7" stroke-dasharray="22 12" marker-end="url(#f)"/>
+<line x1="490" y1="620" x2="360.0" y2="620" stroke="#2563eb" stroke-width="7" marker-end="url(#f)"/>
+<circle cx="195" cy="295" r="22" fill="#fff" stroke="#16a34a" stroke-width="6"/>
+<line x1="180" y1="280" x2="110" y2="210" stroke="#16a34a" stroke-width="6" marker-end="url(#g)"/>
+<text x="570" y="560" font-size="22" fill="#15803d" font-weight="600" text-anchor="start">entrada (de la bomba),</text>
+<text x="570" y="586" font-size="20" fill="#0f172a" font-weight="400" text-anchor="start">pegada a la pared</text>
+<text x="170" y="202" font-size="22" fill="#15803d" font-weight="600" text-anchor="start">salida Ø 6 mm, arriba</text>
+<text x="350.0" y="710" font-size="22" fill="#0f172a" font-weight="600" text-anchor="middle">El chorro va por la pared, no al sensor: da la vuelta y sale.</text>
+<text x="1100" y="160" font-size="22" fill="#2563eb" font-weight="700" text-anchor="start">VISTA DE COSTADO</text>
+<rect x="1100" y="230" width="440" height="280" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="6"/>
+<rect x="1200" y="200" width="240" height="34" fill="#1e3a8a"/>
+<text x="1320" y="224" font-size="16" fill="#fff" font-weight="600" text-anchor="middle">placa del MQ-8, en la tapa</text>
+<rect x="1250" y="234" width="140" height="120" rx="12" fill="#9ca3af" stroke="#374151" stroke-width="4"/>
+<text x="1320" y="302" font-size="24" fill="#0f172a" font-weight="700" text-anchor="middle">sensor</text>
+<rect x="1540" y="450" width="90" height="26" fill="#16a34a" opacity="0.8"/>
+<line x1="1530" y1="463" x2="1160" y2="463" stroke="#2563eb" stroke-width="7" marker-end="url(#f)"/>
+<path d="M1160 450 C 1120 370, 1120 350, 1140 290" fill="none" stroke="#2563eb" stroke-width="7" stroke-dasharray="22 12" marker-end="url(#f)"/>
+<rect x="1074" y="260" width="30" height="34" fill="#fff" stroke="#16a34a" stroke-width="5"/>
+<line x1="1070" y1="277" x2="990" y2="277" stroke="#16a34a" stroke-width="6" marker-end="url(#g)"/>
+<text x="1640" y="470" font-size="22" fill="#15803d" font-weight="600" text-anchor="start">entrada abajo</text>
+<text x="980" y="250" font-size="22" fill="#15803d" font-weight="600" text-anchor="end">salida arriba,</text>
+<text x="980" y="276" font-size="20" fill="#0f172a" font-weight="400" text-anchor="end">directo afuera</text>
+<text x="1320.0" y="570" font-size="22" fill="#0f172a" font-weight="600" text-anchor="middle">Abajo entra, da la vuelta alrededor del sensor y sale arriba.</text>
+<rect x="870" y="656" width="990" height="350" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="3"/>
+<text x="900" y="700" font-size="26" fill="#0f172a" font-weight="700" text-anchor="start">Las cuentas (cámara de unos 35 × 35 × 30 mm)</text>
+<text x="900" y="744" font-size="22" fill="#0f172a" font-weight="400" text-anchor="start">Volumen: ≈ 33 mL. Con la sonda, la bomba mueve ≈ 1 a 2 L/min.</text>
+<text x="900" y="784" font-size="22" fill="#0f172a" font-weight="400" text-anchor="start">El aire de la cámara se renueva cada 1 a 2 s: la lectura llega en unos 3 a 6 s.</text>
+<text x="900" y="824" font-size="22" fill="#0f172a" font-weight="400" text-anchor="start">Más la manguera: 1,5 m de Ø 4 mm guardan 19 mL, otro 0,6 a 1,1 s.</text>
+<text x="900" y="864" font-size="22" fill="#0f172a" font-weight="400" text-anchor="start">El chorro sale de la boquilla a 3–7 m/s; dentro de la cámara, el aire</text>
+<text x="900" y="904" font-size="22" fill="#0f172a" font-weight="400" text-anchor="start">anda a 1,6–3,2 cm/s: unas 200 veces más lento.</text>
+<text x="900" y="944" font-size="22" fill="#0f172a" font-weight="400" text-anchor="start">Si el chorro pega en el sensor, lo enfría y la lectura cambia.</text>
+<text x="900" y="984" font-size="22" fill="#0f172a" font-weight="400" text-anchor="start">Salida de Ø 6 mm o más: el aire sale sin hacer presión.</text>
+<text x="960" y="1060" font-size="20" fill="#64748b" text-anchor="middle">Caudal: ficha de una mini bomba de 5 V con motor 370, ≥ 2,2 L/min sin carga; con la sonda, estimado. Boquilla Ø 2,5 mm por dentro, estimada.</text>
+</svg>
