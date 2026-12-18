@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="Ubuntu, DejaVu Sans">
+<rect width="1920" height="1080" fill="#f4f7fb"/><rect width="1920" height="96" fill="#0b1220"/>
+<text x="60" y="62" font-size="40" font-weight="700" fill="#fff">Ventilación y ventilador (opcional)</text>
+<text x="1860" y="62" font-size="24" fill="#8fb3ff" text-anchor="end">Recomendación · esquema, no está a escala</text>
+<defs><marker id="az" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="24" refX="12" refY="12" orient="auto"><path d="M0,0 L24,12 L0,24z" fill="#2563eb"/></marker><marker id="rj" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="24" refX="12" refY="12" orient="auto"><path d="M0,0 L24,12 L0,24z" fill="#dc2626"/></marker></defs>
+<text x="90" y="150" font-size="22" fill="#2563eb" font-weight="700" text-anchor="start">A · LA PARED DEL COSTADO, VISTA DE AFUERA</text>
+<rect x="110" y="250" width="700" height="280" rx="10" fill="#1f2937" stroke="#0f172a" stroke-width="4"/>
+<circle cx="280" cy="310" r="12" fill="#f4f7fb" stroke="#64748b" stroke-width="2"/>
+<circle cx="280" cy="475" r="12" fill="#f4f7fb" stroke="#64748b" stroke-width="2"/>
+<circle cx="328" cy="310" r="12" fill="#f4f7fb" stroke="#64748b" stroke-width="2"/>
+<circle cx="328" cy="475" r="12" fill="#f4f7fb" stroke="#64748b" stroke-width="2"/>
+<circle cx="376" cy="310" r="12" fill="#f4f7fb" stroke="#64748b" stroke-width="2"/>
+<circle cx="376" cy="475" r="12" fill="#f4f7fb" stroke="#64748b" stroke-width="2"/>
+<circle cx="424" cy="310" r="12" fill="#f4f7fb" stroke="#64748b" stroke-width="2"/>
+<circle cx="424" cy="475" r="12" fill="#f4f7fb" stroke="#64748b" stroke-width="2"/>
+<circle cx="472" cy="310" r="12" fill="#f4f7fb" stroke="#64748b" stroke-width="2"/>
+<circle cx="472" cy="475" r="12" fill="#f4f7fb" stroke="#64748b" stroke-width="2"/>
+<circle cx="520" cy="310" r="12" fill="#f4f7fb" stroke="#64748b" stroke-width="2"/>
+<circle cx="520" cy="475" r="12" fill="#f4f7fb" stroke="#64748b" stroke-width="2"/>
+<circle cx="568" cy="310" r="12" fill="#f4f7fb" stroke="#64748b" stroke-width="2"/>
+<circle cx="568" cy="475" r="12" fill="#f4f7fb" stroke="#64748b" stroke-width="2"/>
+<circle cx="616" cy="310" r="12" fill="#f4f7fb" stroke="#64748b" stroke-width="2"/>
+<circle cx="616" cy="475" r="12" fill="#f4f7fb" stroke="#64748b" stroke-width="2"/>
+<circle cx="664" cy="310" r="12" fill="#f4f7fb" stroke="#64748b" stroke-width="2"/>
+<circle cx="664" cy="475" r="12" fill="#f4f7fb" stroke="#64748b" stroke-width="2"/>
+<rect x="417.0" y="255.0" width="110" height="110" rx="8" fill="none" stroke="#f59e0b" stroke-width="5" stroke-dasharray="12 8"/>
+<text x="472" y="400" font-size="20" fill="#b45309" font-weight="600" text-anchor="middle">el ventilador, por dentro</text>
+<line x1="300" y1="610" x2="300" y2="497" stroke="#2563eb" stroke-width="6" marker-end="url(#az)"/>
+<line x1="480" y1="610" x2="480" y2="497" stroke="#2563eb" stroke-width="6" marker-end="url(#az)"/>
+<line x1="660" y1="610" x2="660" y2="497" stroke="#2563eb" stroke-width="6" marker-end="url(#az)"/>
+<line x1="424" y1="292" x2="424" y2="188" stroke="#dc2626" stroke-width="6" marker-end="url(#rj)"/>
+<line x1="472" y1="292" x2="472" y2="188" stroke="#dc2626" stroke-width="6" marker-end="url(#rj)"/>
+<line x1="520" y1="292" x2="520" y2="188" stroke="#dc2626" stroke-width="6" marker-end="url(#rj)"/>
+<text x="690" y="600" font-size="24" fill="#1d4ed8" font-weight="600" text-anchor="start">entra el aire fresco, abajo</text>
+<text x="550" y="200" font-size="24" fill="#b91c1c" font-weight="600" text-anchor="start">sale el caliente, arriba</text>
+<text x="110" y="655" font-size="24" fill="#0f172a" font-weight="600" text-anchor="start">Dos filas de agujeros, una abajo y otra arriba.</text>
+<text x="990" y="150" font-size="22" fill="#2563eb" font-weight="700" text-anchor="start">B · CORTE DE COSTADO</text>
+<rect x="1010" y="250" width="640" height="330" rx="8" fill="#e2e8f0" stroke="#1f2937" stroke-width="6"/>
+<rect x="1058" y="528" width="12" height="52" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+<rect x="1260" y="528" width="12" height="52" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+<rect x="1040" y="500" width="250" height="28" rx="6" fill="#1e3a8a" stroke="#0f172a" stroke-width="2"/>
+<text x="1165.0" y="488" font-size="20" fill="#0f172a" font-weight="600" text-anchor="middle">Baterías (placa)</text>
+<rect x="1060" y="452" width="210" height="46" rx="20" fill="#0d9488" stroke="#0f172a" stroke-width="2"/>
+<rect x="1358" y="520" width="12" height="60" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+<rect x="1480" y="520" width="12" height="60" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+<rect x="1340" y="500" width="170" height="20" rx="6" fill="#0f172a" stroke="#0f172a" stroke-width="2"/>
+<text x="1425.0" y="488" font-size="20" fill="#0f172a" font-weight="600" text-anchor="middle">ESP32</text>
+<text x="1130" y="624" font-size="20" fill="#475569" font-weight="400" text-anchor="middle">separadores de plástico</text>
+<line x1="1130" y1="604" x2="1064" y2="550" stroke="#475569" stroke-width="2"/>
+<rect x="1644" y="284" width="12" height="32" fill="#f4f7fb"/>
+<rect x="1644" y="524" width="12" height="32" fill="#f4f7fb"/>
+<rect x="1578.0" y="268.0" width="64" height="64" rx="8" fill="#334155" stroke="#0f172a" stroke-width="3" />
+<circle cx="1610" cy="300" r="27.2" fill="#1e293b"/>
+<path d="M1610 300 q 16.0 -4.8 24.0 6.4" fill="#94a3b8" transform="rotate(0 1610 300)"/>
+<path d="M1610 300 q 16.0 -4.8 24.0 6.4" fill="#94a3b8" transform="rotate(72 1610 300)"/>
+<path d="M1610 300 q 16.0 -4.8 24.0 6.4" fill="#94a3b8" transform="rotate(144 1610 300)"/>
+<path d="M1610 300 q 16.0 -4.8 24.0 6.4" fill="#94a3b8" transform="rotate(216 1610 300)"/>
+<path d="M1610 300 q 16.0 -4.8 24.0 6.4" fill="#94a3b8" transform="rotate(288 1610 300)"/>
+<circle cx="1610" cy="300" r="7.04" fill="#475569"/>
+<text x="1625" y="364" font-size="20" fill="#b45309" font-weight="700" text-anchor="end">ventilador</text>
+<line x1="1740" y1="540" x2="1662" y2="540" stroke="#2563eb" stroke-width="6" marker-end="url(#az)"/>
+<path d="M1630 540 C 1490 540, 1350 400, 1560 310" fill="none" stroke="#2563eb" stroke-width="5" stroke-dasharray="16 10" marker-end="url(#az)"/>
+<line x1="1660" y1="300" x2="1750" y2="300" stroke="#dc2626" stroke-width="6" marker-end="url(#rj)"/>
+<text x="1670" y="270" font-size="20" fill="#b91c1c" font-weight="700" text-anchor="start">sopla hacia afuera</text>
+<text x="1670" y="520" font-size="20" fill="#1d4ed8" font-weight="700" text-anchor="start">entra</text>
+<text x="1270.0" y="290" font-size="20" fill="#1d4ed8" font-weight="400" text-anchor="middle">el aire pasa por arriba de las placas</text>
+<text x="1040" y="670" font-size="22" fill="#0f172a" font-weight="600" text-anchor="start">Cada placa, sobre separadores de plástico.</text>
+<text x="90" y="705" font-size="22" fill="#2563eb" font-weight="700" text-anchor="start">C · CÓMO SE CONECTA</text>
+<rect x="90" y="735" width="300" height="130" rx="10" fill="#1e3a8a"/>
+<text x="240" y="785" font-size="22" fill="#fff" font-weight="700" text-anchor="middle">Placa de baterías</text>
+<text x="240" y="825" font-size="22" fill="#bfdbfe" font-weight="400" text-anchor="middle">5 V · GND</text>
+<rect x="470" y="747" width="170" height="70" rx="10" fill="#fff" stroke="#94a3b8" stroke-width="3"/>
+<text x="555" y="789" font-size="20" fill="#0f172a" font-weight="600" text-anchor="middle">interruptor</text>
+<line x1="390" y1="782" x2="470" y2="782" stroke="#dc2626" stroke-width="9"/>
+<line x1="640" y1="782" x2="785" y2="782" stroke="#dc2626" stroke-width="9"/>
+<circle cx="785" cy="782" r="12" fill="#dc2626"/>
+<text x="785" y="750" font-size="20" fill="#b91c1c" font-weight="700" text-anchor="middle">+5 V (estrella)</text>
+<line x1="390" y1="840" x2="785" y2="840" stroke="#111827" stroke-width="9"/>
+<line x1="785" y1="840" x2="785" y2="960" stroke="#111827" stroke-width="9"/>
+<circle cx="785" cy="960" r="12" fill="#111827"/>
+<text x="785" y="1000" font-size="20" fill="#0f172a" font-weight="700" text-anchor="middle">GND común</text>
+<line x1="797" y1="782" x2="865" y2="782" stroke="#dc2626" stroke-width="5" stroke-dasharray="10 6"/>
+<text x="875" y="789" font-size="19" fill="#64748b" font-weight="400" text-anchor="start">a la ESP32 (VIN), al sensor, a la pantalla y a la bomba</text>
+<rect x="993.0" y="863.0" width="84" height="84" rx="8" fill="#334155" stroke="#0f172a" stroke-width="3" />
+<circle cx="1035" cy="905" r="35.699999999999996" fill="#1e293b"/>
+<path d="M1035 905 q 21.0 -6.3 31.5 8.4" fill="#94a3b8" transform="rotate(0 1035 905)"/>
+<path d="M1035 905 q 21.0 -6.3 31.5 8.4" fill="#94a3b8" transform="rotate(72 1035 905)"/>
+<path d="M1035 905 q 21.0 -6.3 31.5 8.4" fill="#94a3b8" transform="rotate(144 1035 905)"/>
+<path d="M1035 905 q 21.0 -6.3 31.5 8.4" fill="#94a3b8" transform="rotate(216 1035 905)"/>
+<path d="M1035 905 q 21.0 -6.3 31.5 8.4" fill="#94a3b8" transform="rotate(288 1035 905)"/>
+<circle cx="1035" cy="905" r="9.24" fill="#475569"/>
+<polyline points="785,782 825,782 825,885 993,885" fill="none" stroke="#dc2626" stroke-width="7" stroke-linejoin="round"/>
+<polyline points="797,960 925,960 925,925 993,925" fill="none" stroke="#111827" stroke-width="7" stroke-linejoin="round"/>
+<text x="1095" y="891" font-size="20" fill="#b91c1c" font-weight="700" text-anchor="start">rojo → 5 V, después del interruptor</text>
+<text x="1095" y="931" font-size="20" fill="#0f172a" font-weight="700" text-anchor="start">negro → GND común</text>
+<rect x="1450" y="700" width="420" height="300" rx="14" fill="#fffbeb" stroke="#b45309" stroke-width="4"/>
+<text x="1472" y="742" font-size="26" fill="#b45309" font-weight="700" text-anchor="start">El ventilador</text>
+<text x="1472" y="784" font-size="21" fill="#0f172a" font-weight="400" text-anchor="start">25 × 25 mm, 5 V.</text>
+<text x="1472" y="815" font-size="21" fill="#0f172a" font-weight="400" text-anchor="start">Sin escobillas (brushless),</text>
+<text x="1472" y="846" font-size="21" fill="#0f172a" font-weight="400" text-anchor="start">de 2 cables.</text>
+<text x="1472" y="877" font-size="21" fill="#0f172a" font-weight="400" text-anchor="start">Sopla hacia afuera.</text>
+<text x="1472" y="908" font-size="21" fill="#0f172a" font-weight="400" text-anchor="start">La cámara del sensor sigue</text>
+<text x="1472" y="939" font-size="21" fill="#0f172a" font-weight="400" text-anchor="start">cerrada: el ventilador no toca</text>
+<text x="1472" y="970" font-size="21" fill="#0f172a" font-weight="400" text-anchor="start">el aire de la sonda.</text>
+<text x="960" y="1060" font-size="20" fill="#64748b" text-anchor="middle">Proyecto didáctico para aprender. No es un equipo profesional ni una alarma de gas.</text>
+</svg>

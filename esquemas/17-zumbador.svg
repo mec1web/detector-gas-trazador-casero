@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="Ubuntu, DejaVu Sans">
+<rect width="1920" height="1080" fill="#f4f7fb"/><rect width="1920" height="96" fill="#0b1220"/>
+<text x="60" y="62" font-size="40" font-weight="700" fill="#fff">El zumbador (opcional)</text>
+<text x="1860" y="62" font-size="24" fill="#8fb3ff" text-anchor="end">Recomendado</text>
+<text x="1045.0" y="172" font-size="30" fill="#0f172a" font-weight="700" text-anchor="middle">ESP32</text>
+<rect x="880" y="190" width="330" height="690" rx="18" fill="#1e293b" stroke="#0f172a" stroke-width="4"/>
+<rect x="975" y="250" width="140" height="170" rx="8" fill="#cbd5e1" stroke="#94a3b8" stroke-width="3"/>
+<text x="1045" y="340" font-size="24" fill="#334155" font-weight="700" text-anchor="middle">ESP32</text>
+<circle cx="902" cy="452" r="8" fill="#a16207" stroke="#111827" stroke-width="2"/>
+<text x="920" y="459" font-size="17" fill="#94a3b8" font-weight="400" text-anchor="start">EN</text>
+<circle cx="1188" cy="452" r="8" fill="#a16207" stroke="#111827" stroke-width="2"/>
+<text x="1170" y="459" font-size="17" fill="#94a3b8" font-weight="400" text-anchor="end">D23</text>
+<circle cx="902" cy="480" r="8" fill="#a16207" stroke="#111827" stroke-width="2"/>
+<text x="920" y="487" font-size="17" fill="#94a3b8" font-weight="400" text-anchor="start">VP</text>
+<circle cx="1188" cy="480" r="8" fill="#a16207" stroke="#111827" stroke-width="2"/>
+<text x="1170" y="487" font-size="17" fill="#94a3b8" font-weight="400" text-anchor="end">D22</text>
+<circle cx="902" cy="508" r="8" fill="#a16207" stroke="#111827" stroke-width="2"/>
+<text x="920" y="515" font-size="17" fill="#94a3b8" font-weight="400" text-anchor="start">VN</text>
+<circle cx="1188" cy="508" r="8" fill="#a16207" stroke="#111827" stroke-width="2"/>
+<text x="1170" y="515" font-size="17" fill="#94a3b8" font-weight="400" text-anchor="end">TX0</text>
+<circle cx="902" cy="536" r="8" fill="#a16207" stroke="#111827" stroke-width="2"/>
+<text x="920" y="543" font-size="17" fill="#94a3b8" font-weight="400" text-anchor="start">D34</text>
+<circle cx="1188" cy="536" r="8" fill="#a16207" stroke="#111827" stroke-width="2"/>
+<text x="1170" y="543" font-size="17" fill="#94a3b8" font-weight="400" text-anchor="end">RX0</text>
+<circle cx="902" cy="564" r="8" fill="#a16207" stroke="#111827" stroke-width="2"/>
+<text x="920" y="571" font-size="17" fill="#94a3b8" font-weight="400" text-anchor="start">D35</text>
+<circle cx="1188" cy="564" r="8" fill="#a16207" stroke="#111827" stroke-width="2"/>
+<text x="1170" y="571" font-size="17" fill="#94a3b8" font-weight="400" text-anchor="end">D21</text>
+<circle cx="902" cy="592" r="8" fill="#a16207" stroke="#111827" stroke-width="2"/>
+<text x="920" y="599" font-size="17" fill="#94a3b8" font-weight="400" text-anchor="start">D32</text>
+<circle cx="1188" cy="592" r="8" fill="#a16207" stroke="#111827" stroke-width="2"/>
+<text x="1170" y="599" font-size="17" fill="#94a3b8" font-weight="400" text-anchor="end">D19</text>
+<circle cx="902" cy="620" r="8" fill="#a16207" stroke="#111827" stroke-width="2"/>
+<text x="920" y="627" font-size="17" fill="#94a3b8" font-weight="400" text-anchor="start">D33</text>
+<circle cx="1188" cy="620" r="8" fill="#a16207" stroke="#111827" stroke-width="2"/>
+<text x="1170" y="627" font-size="17" fill="#94a3b8" font-weight="400" text-anchor="end">D18</text>
+<circle cx="902" cy="648" r="8" fill="#facc15" stroke="#111827" stroke-width="2"/>
+<text x="920" y="655" font-size="22" fill="#38bdf8" font-weight="700" text-anchor="start">D25</text>
+<circle cx="1188" cy="648" r="8" fill="#a16207" stroke="#111827" stroke-width="2"/>
+<text x="1170" y="655" font-size="17" fill="#94a3b8" font-weight="400" text-anchor="end">D5</text>
+<circle cx="902" cy="676" r="8" fill="#a16207" stroke="#111827" stroke-width="2"/>
+<text x="920" y="683" font-size="17" fill="#94a3b8" font-weight="400" text-anchor="start">D26</text>
+<circle cx="1188" cy="676" r="8" fill="#a16207" stroke="#111827" stroke-width="2"/>
+<text x="1170" y="683" font-size="17" fill="#94a3b8" font-weight="400" text-anchor="end">TX2</text>
+<circle cx="902" cy="704" r="8" fill="#a16207" stroke="#111827" stroke-width="2"/>
+<text x="920" y="711" font-size="17" fill="#94a3b8" font-weight="400" text-anchor="start">D27</text>
+<circle cx="1188" cy="704" r="8" fill="#a16207" stroke="#111827" stroke-width="2"/>
+<text x="1170" y="711" font-size="17" fill="#94a3b8" font-weight="400" text-anchor="end">RX2</text>
+<circle cx="902" cy="732" r="8" fill="#a16207" stroke="#111827" stroke-width="2"/>
+<text x="920" y="739" font-size="17" fill="#94a3b8" font-weight="400" text-anchor="start">D14</text>
+<circle cx="1188" cy="732" r="8" fill="#a16207" stroke="#111827" stroke-width="2"/>
+<text x="1170" y="739" font-size="17" fill="#94a3b8" font-weight="400" text-anchor="end">D4</text>
+<circle cx="902" cy="760" r="8" fill="#a16207" stroke="#111827" stroke-width="2"/>
+<text x="920" y="767" font-size="17" fill="#94a3b8" font-weight="400" text-anchor="start">D12</text>
+<circle cx="1188" cy="760" r="8" fill="#a16207" stroke="#111827" stroke-width="2"/>
+<text x="1170" y="767" font-size="17" fill="#94a3b8" font-weight="400" text-anchor="end">D2</text>
+<circle cx="902" cy="788" r="8" fill="#a16207" stroke="#111827" stroke-width="2"/>
+<text x="920" y="795" font-size="17" fill="#94a3b8" font-weight="400" text-anchor="start">D13</text>
+<circle cx="1188" cy="788" r="8" fill="#a16207" stroke="#111827" stroke-width="2"/>
+<text x="1170" y="795" font-size="17" fill="#94a3b8" font-weight="400" text-anchor="end">D15</text>
+<circle cx="902" cy="816" r="8" fill="#facc15" stroke="#111827" stroke-width="2"/>
+<text x="920" y="823" font-size="22" fill="#38bdf8" font-weight="700" text-anchor="start">GND</text>
+<circle cx="1188" cy="816" r="8" fill="#a16207" stroke="#111827" stroke-width="2"/>
+<text x="1170" y="823" font-size="17" fill="#94a3b8" font-weight="400" text-anchor="end">GND</text>
+<circle cx="902" cy="844" r="8" fill="#a16207" stroke="#111827" stroke-width="2"/>
+<text x="920" y="851" font-size="17" fill="#94a3b8" font-weight="400" text-anchor="start">VIN</text>
+<circle cx="1188" cy="844" r="8" fill="#a16207" stroke="#111827" stroke-width="2"/>
+<text x="1170" y="851" font-size="19" fill="#7dd3fc" font-weight="600" text-anchor="end">3V3</text>
+<text x="330" y="290" font-size="28" fill="#0f172a" font-weight="700" text-anchor="middle">Zumbador pasivo</text>
+<text x="330" y="322" font-size="22" fill="#0f172a" font-weight="400" text-anchor="middle">2 patas</text>
+<circle cx="330" cy="420" r="85" fill="#111827"/><circle cx="330" cy="420" r="14" fill="#374151"/>
+<text x="370" y="388" font-size="34" fill="#fff" font-weight="700" text-anchor="middle">+</text>
+<line x1="400" y1="390" x2="480" y2="390" stroke="#9ca3af" stroke-width="6"/>
+<line x1="408" y1="460" x2="480" y2="460" stroke="#9ca3af" stroke-width="6"/>
+<polyline points="480,390 580,390" fill="none" stroke="#f97316" stroke-width="9"/>
+<rect x="580" y="370" width="150" height="40" rx="18" fill="#e7d3a8" stroke="#8a6d3b" stroke-width="3"/>
+<rect x="604" y="370" width="12" height="40" fill="#7c3f00"/>
+<rect x="632" y="370" width="12" height="40" fill="#111827"/>
+<rect x="660" y="370" width="12" height="40" fill="#7c3f00"/>
+<rect x="688" y="370" width="12" height="40" fill="#c9a227"/>
+<polyline points="730,390 770,390 770,648 894,648" fill="none" stroke="#f97316" stroke-width="9" stroke-linejoin="round"/>
+<text x="655.0" y="354" font-size="24" fill="#9a3412" font-weight="700" text-anchor="middle">100 Ω en serie</text>
+<text x="655.0" y="446" font-size="22" fill="#0f172a" font-weight="400" text-anchor="middle">protege el pin</text>
+<text x="755" y="634" font-size="24" fill="#9a3412" font-weight="700" text-anchor="end">+ al D25</text>
+<polyline points="480,460 520,460 520,816 894,816" fill="none" stroke="#111827" stroke-width="9" stroke-linejoin="round"/>
+<text x="755" y="802" font-size="24" fill="#0f172a" font-weight="700" text-anchor="end">− a GND</text>
+<rect x="1290" y="150" width="580" height="250" rx="14" fill="#fff" stroke="#2563eb" stroke-width="4"/>
+<text x="1314" y="192" font-size="26" fill="#2563eb" font-weight="700" text-anchor="start">Para qué sirve</text>
+<text x="1314" y="232" font-size="22" fill="#0f172a" font-weight="400" text-anchor="start">Al tomar el cero: un pitido.</text>
+<text x="1314" y="266" font-size="22" fill="#0f172a" font-weight="400" text-anchor="start">Con gas: pita más rápido y más agudo,</text>
+<text x="1314" y="300" font-size="22" fill="#0f172a" font-weight="400" text-anchor="start">como un contador Geiger.</text>
+<text x="1314" y="334" font-size="22" fill="#0f172a" font-weight="400" text-anchor="start">Sin gas (índice menor que 20): en silencio.</text>
+<rect x="1290" y="430" width="580" height="170" rx="14" fill="#fffbeb" stroke="#b45309" stroke-width="4"/>
+<text x="1314" y="472" font-size="26" fill="#b45309" font-weight="700" text-anchor="start">Pasivo, no activo</text>
+<text x="1314" y="512" font-size="22" fill="#0f172a" font-weight="400" text-anchor="start">El programa cambia el tono.</text>
+<text x="1314" y="546" font-size="22" fill="#0f172a" font-weight="400" text-anchor="start">Uno activo suena siempre igual.</text>
+<rect x="1290" y="630" width="580" height="210" rx="14" fill="#f0fdf4" stroke="#15803d" stroke-width="4"/>
+<text x="1314" y="672" font-size="26" fill="#15803d" font-weight="700" text-anchor="start">Si es de módulo (3 pines)</text>
+<text x="1314" y="712" font-size="22" fill="#0f172a" font-weight="400" text-anchor="start">La señal (S o I/O) al D25,</text>
+<text x="1314" y="746" font-size="22" fill="#0f172a" font-weight="400" text-anchor="start">el − a GND</text>
+<text x="1314" y="780" font-size="22" fill="#0f172a" font-weight="400" text-anchor="start">y, si tiene VCC, a 3V3.</text>
+<rect x="60" y="920" width="1800" height="76" rx="12" fill="#e2e8f0"/>
+<text x="90" y="956" font-size="21" fill="#0f172a" font-weight="400" text-anchor="start">En el programa: pin 25 · al tomar el cero, 2000 Hz durante 80 ms · con gas, un pitido de 25 ms</text>
+<text x="90" y="984" font-size="21" fill="#0f172a" font-weight="400" text-anchor="start">cada 800 → 60 ms y de 900 → 3500 Hz, mientras el índice va de 20 a 999</text>
+<text x="960" y="1060" font-size="20" fill="#64748b" text-anchor="middle">Proyecto didáctico para aprender. No es un equipo profesional ni una alarma de gas.</text>
+</svg>

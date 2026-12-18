@@ -1,6 +1,7 @@
 # Lista de materiales
 
-Son las piezas que yo usé. Búscalas en la tienda de electrónica que prefieras: lo importante es el modelo, no la
+Son las piezas que te recomiendo (en mi prototipo, la batería es una placa de una sola pila; para el tuyo, mejor la
+doble). Búscalas en la tienda de electrónica que prefieras: lo importante es el modelo, no la
 tienda. Antes de comprar, lee en cada pieza lo que dice «Revisa antes de comprar».
 
 ## Resumen
@@ -15,13 +16,12 @@ tienda. Antes de comprar, lee en cada pieza lo que dice «Revisa antes de compra
 | 6 | Tarjeta microSD *(opcional)* | 32 GB o menos | 1 |
 | 7 | Bomba de aire | Mini bomba de 5 V, motor 370 | 1 |
 | 8 | Manguera y sonda | Manguera de PVC o PU (no de silicona) + tubo de PVC de 20 mm + una botella de plástico | según tu sonda |
-| 9 | Resistencias *(para la versión recomendada, sensor a 5 V)* | 100 kΩ y 150 kΩ, 1/4 W | 1 de cada |
-| 9 | Condensadores | 100 nF cerámicos + 10 µF electrolítico | 2–3 + 1 |
+| 9 | Resistencias y condensadores *(para la versión recomendada, sensor a 5 V)* | 100 kΩ y 150 kΩ, 1/4 W + 100 nF cerámicos y 10 µF electrolítico | 1 de cada + 2–3 + 1 |
 | 10 | Batería | Placa doble 18650 con protección (V8, USB-C) + 2 baterías 18650 iguales | 1 + 2 |
-| 11 | Interruptor *(opcional)* | El de la placa de la batería sirve; uno de 2 pines si lo quieres más grande | 0 o 1 (+1 si quieres apagar la bomba aparte) |
+| 11 | Interruptor | De balancín, 2 pines, 1 A o más, en la pared de la caja | 1 (+1 si quieres apagar la bomba aparte) |
 | 12 | Caja del aparato | Caja de plástico para proyectos | 1 |
 | 13 | Cables | Dupont + cable de 22 AWG rojo y negro | 1 juego |
-| 14 | Zumbador *(opcional)* | Zumbador pasivo | 1 |
+| 14 | Zumbador *(opcional)* | Zumbador pasivo + resistencia de 100 Ω | 1 + 1 |
 | 15 | Herramientas | Ver la lista al final | — |
 
 ## 1. ESP32 DevKit V1 (30 pines)
@@ -172,12 +172,12 @@ Estas resistencias solo hacen falta si armas la versión recomendada, con el sen
 
 ## 11. Interruptor
 
-- **La placa de la batería ya trae su interruptor, y te puede servir.** Con el multímetro, revisa que al apagarlo
-  no salgan 5 V de los pines. Queda dentro de la caja.
-- **Opcional:** si quieres uno más grande, para prenderlo desde afuera, lo compras aparte: interruptor de balancín (o
-  de palanca) de **2 pines**, encendido/apagado. Va en el cable de 5 V, a la salida de la placa de la batería (dibujo
-  [04-energia](esquemas/04-energia.png)).
-- **Cantidad:** 0 o 1. Pon otro si quieres apagar la bomba sin apagar el sensor (el sensor tarda minutos en
+- **Modelo:** interruptor de balancín (o de palanca) de **2 pines**, encendido/apagado. Va en la pared de la caja,
+  en el cable de 5 V, a la salida de la placa de la batería (dibujos [04-energia](esquemas/04-energia.png) y
+  [16-interruptor-cual-es-cual](esquemas/16-interruptor-cual-es-cual.png)). Es el que prende y apaga el aparato.
+- **Encender y cargar son dos cosas distintas:** para cargar, el conector USB-C de la placa, por un agujero de la
+  caja. Aunque la placa traiga su propio botón o interruptor, ese queda dentro de la caja.
+- **Cantidad:** 1. Pon otro si quieres apagar la bomba sin apagar el sensor (el sensor tarda minutos en
   calentarse).
 - **Revisa antes de comprar:** que aguante **1 A o más** en corriente directa (los de «3 A 250 V» sobran).
 
@@ -210,6 +210,9 @@ Estas resistencias solo hacen falta si armas la versión recomendada, con el sen
 - **Modelo:** zumbador **pasivo** (buzzer pasivo), suelto o en módulo, de 3,3–5 V.
 - **Cantidad:** 1.
 - **Para qué sirve:** pita más rápido y más agudo cuando sube la lectura. Va al GPIO25 y a GND.
+- **Con una resistencia de 100 Ω** (1/4 W) entre el GPIO25 y el + del zumbador: protege el pin. Si es de módulo
+  de 3 pines, la señal va al GPIO25, el − a GND y, si tiene VCC, a 3,3 V (dibujo
+  [17-zumbador](esquemas/17-zumbador.png)).
 - **Revisa antes de comprar:** que sea **pasivo**: el programa cambia el tono, y un zumbador activo suena siempre
   igual. Hay anuncios que venden los dos: elige «pasivo» («passive»).
 

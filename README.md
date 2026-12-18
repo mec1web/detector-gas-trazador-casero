@@ -62,7 +62,8 @@ se equivoca: si algo no coincide con los dibujos de aquí, confía en los dibujo
 
 ## Materiales
 
-Son las piezas que yo usé. No pongo dónde comprarlas: búscalas en la tienda de electrónica que prefieras. Lo
+Son las piezas que te recomiendo. En mi prototipo, la batería es una placa de una sola pila; para el tuyo, mejor
+la doble, como en la lista. No pongo dónde comprarlas: búscalas en la tienda de electrónica que prefieras. Lo
 importante es el modelo. **La lista completa, con lo que debes revisar antes de comprar cada pieza, está en
 [materiales.md](materiales.md).**
 
@@ -78,11 +79,11 @@ importante es el modelo. **La lista completa, con lo que debes revisar antes de 
 | Resistencias | 100 kΩ y 150 kΩ, 1/4 W | 1 de cada |
 | Condensadores | 100 nF cerámicos + 10 µF electrolítico | 2–3 + 1 |
 | Batería | Placa para 2 baterías 18650 con protección + 2 baterías 18650 iguales | 1 + 2 |
-| Interruptor *(opcional)* | El de la placa de la batería sirve; si lo quieres más grande: 2 pines, 1 A o más | 0 o 1 |
+| Interruptor | De balancín, 2 pines, 1 A o más, en la pared de la caja | 1 |
 | Caja del aparato | Caja de plástico para proyectos: mejor unos 16 × 11 cm (en 15 × 10 × 6 entra, justo) | 1 |
 | Ventilador *(opcional)* | 25 mm, 5 V | 1 |
 | Cables | Dupont + cable de 22 AWG rojo y negro | 1 juego |
-| Zumbador *(opcional)* | Zumbador pasivo | 1 |
+| Zumbador *(opcional)* | Zumbador pasivo + resistencia de 100 Ω | 1 + 1 |
 | Tarjeta microSD *(opcional)* | 32 GB o menos | 1 |
 
 **Un consejo:** cuando te llegue el sensor, déjalo encendido 48 horas antes de usarlo por primera vez (lo pide el
@@ -108,7 +109,7 @@ referencia.
 
 Al lado de cada pin de la ESP32 está su nombre escrito. El pin 34 dice **D34**; el 16 dice **RX2** y el 17,
 **TX2**; los 5 V entran por **VIN** y los negativos son los que dicen **GND**. En el sensor, sus cuatro patas dicen
-**VCC, GND, DO y AO**. En la placa de baterías, busca los pines de **5V** y **GND**.
+**VCC, GND, DO y AO**. En la placa de baterías, busca los pines de **5V** y **GND** (el de 3V no se usa).
 
 ![Dónde está cada pin](esquemas/07-donde-esta-cada-pin.png)
 
@@ -118,9 +119,16 @@ Los 5 V salen de los pines de la placa de baterías, pasan por el interruptor y 
 por el pin VIN, al sensor, a la pantalla y a la bomba. Todos los negativos, juntos. Un condensador de 10 µF en la
 entrada de 5 V y uno de 100 nF en los dos bornes de la bomba (quita el ruido del motor).
 
-**El interruptor:** la placa de baterías ya trae el suyo, y te puede servir. Con el multímetro, revisa que al
-apagarlo no salgan 5 V de los pines; queda dentro de la caja. Si quieres uno más grande, para prenderlo desde
-afuera, lo compras aparte y va en el cable de 5 V, como en el dibujo.
+**Encender y cargar son dos cosas distintas.** Para prender y apagar el aparato, pon un **interruptor de balancín**
+en la pared de la caja, en el cable de 5 V, a la salida de la placa de baterías (como en el dibujo): queda a mano,
+por fuera. Aunque tu placa traiga su propio botón o interruptor, ese queda dentro de la caja. Para **cargar**, usas
+el conector USB-C de la placa, por un agujero de la caja, sin abrirla. Con el multímetro, revisa que con el
+interruptor apagado no salgan 5 V después de él.
+
+En mi prototipo, la placa es de una sola pila y uso su interruptor pequeño, blanco, que corta la salida de la placa.
+Para el tuyo, la placa doble y el de balancín.
+
+![El interruptor: cuál es cuál](esquemas/16-interruptor-cual-es-cual.png)
 
 **El cable USB a la computadora, solo para programar, y con las baterías desconectadas.**
 
@@ -171,7 +179,11 @@ a aspirar. El programa no la controla.
 
 ### 5. El zumbador (opcional)
 
-Un zumbador **pasivo** entre el pin **D25** y GND. Pita más rápido y más agudo cuando sube la lectura.
+Un zumbador **pasivo**: el + al pin **D25**, con una **resistencia de 100 Ω** en el medio (protege el pin), y el −
+a GND. Si es de módulo, de 3 pines: la señal (S o I/O) al D25, el − a GND y, si tiene VCC, a 3,3 V. Da un pitido al
+tomar el cero y, con gas, pita más rápido y más agudo.
+
+![El zumbador](esquemas/17-zumbador.png)
 
 ### Todo junto
 
@@ -200,7 +212,8 @@ los cables también. Después vas fijando pieza por pieza.
 ### La tapa: la pantalla
 
 - La pantalla va en el marco acrílico, que son dos piezas: una delantera, con la ventana, y una trasera, que la
-  protege por detrás. **La pantalla va en medio, como un sándwich**, y los cuatro tornillos lo aprietan todo.
+  protege por detrás. Por fuera de la tapa va la pieza delantera; por dentro, la pantalla, y detrás de ella la pieza
+  trasera. Los cuatro tornillos atraviesan todo, y **la tapa queda apretada entre el marco y la pantalla**.
 - Antes de montarlo, quítale al acrílico el papel protector.
 - En la tapa cortas una ventana del tamaño de la parte visible de la pantalla. La medida está en el dibujo, pero
   **mide tu marco antes de cortar**.
@@ -215,7 +228,13 @@ los cables también. Después vas fijando pieza por pieza.
 - Ninguna placa apoyada encima de otra: cada una **sobre separadores de plástico**.
 - En una pared lateral haz **dos filas de agujeros de ventilación, una abajo y otra arriba**: el aire fresco entra
   por abajo y el caliente sale por arriba.
-- *Opcional:* ahí puedes poner un ventilador pequeño, de 25 mm y 5 V, conectado después del interruptor.
+- *Opcional:* un ventilador pequeño, de 25 mm y 5 V, sin escobillas, de dos cables. Va por dentro, en la fila de
+  arriba, soplando hacia afuera. El rojo a los 5 V **después del interruptor** y el negro a GND: así se prende y se
+  apaga con el aparato. La cámara del sensor sigue cerrada: el ventilador no toca el aire de la sonda.
+
+![Ventilación y ventilador](esquemas/18-ventilacion.png)
+
+![Los agujeros de afuera](esquemas/19-caja-por-fuera.png)
 
 ### La cámara del sensor: que el aire dé la vuelta
 
@@ -327,7 +346,8 @@ Para cargarla hay dos caminos:
 
 - Al encender, el detector **cuenta 60 segundos** mientras el sensor se calienta y después **toma el cero en aire
   limpio**. Por eso hay que encenderlo lejos de cualquier gas.
-- Para repetir el cero, aprieta el botón **BOOT** de la placa.
+- Para repetir el cero, apaga y prende con el interruptor: vuelve a contar y toma el cero. Con la caja abierta,
+  también sirve el botón **BOOT** de la placa.
 - En aire limpio vas a ver un número muy bajo, cerca de cero. Es normal.
 - Si con un poco de gas el número llega enseguida al máximo, o casi no sube, se ajusta en el programa con la línea
   `FULL_SCALE_RAW`: un número más grande sube menos; uno más pequeño, sube más. Pruebas, cargas de nuevo y comparas.
@@ -348,7 +368,7 @@ no pueda provocar una explosión. Este no. Si aspiras gas de cocina, ese gas pas
 Solo gas trazador.
 
 **Cómo hice la prueba del video:** usé gas trazador, la mezcla de 95 % nitrógeno y 5 % hidrógeno. Lo solté en el
-ambiente y la bomba lo aspiró por la sonda. El índice subió hasta 305 y, cuando retiré el gas, bajó solo hasta casi
+ambiente, cerca del sensor. El índice subió hasta 305 y, cuando retiré el gas, bajó solo hasta casi
 cero.
 
 ## Límites
