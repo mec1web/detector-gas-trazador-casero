@@ -125,7 +125,7 @@ por fuera. Aunque tu placa traiga su propio botón o interruptor, ese queda dent
 el conector USB-C de la placa, por un agujero de la caja, sin abrirla. Con el multímetro, revisa que con el
 interruptor apagado no salgan 5 V después de él.
 
-En mi prototipo, la placa es de una sola pila y uso su interruptor pequeño, blanco, que corta la salida de la placa.
+En mi prototipo, la placa es de una sola pila y uso su interruptor pequeño, que queda en un agujero de la caja y corta la salida de la placa.
 Para el tuyo, la placa doble y el de balancín.
 
 ![El interruptor: cuál es cuál](esquemas/16-interruptor-cual-es-cual.png)
