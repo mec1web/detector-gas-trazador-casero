@@ -5,6 +5,9 @@ de hidrógeno MQ-8, una pantalla táctil Nextion y una pequeña bomba de aire. A
 paso a paso: la lista de materiales, los dibujos de cada conexión, el programa de la placa y el diseño de la
 pantalla.
 
+**▶️ El video, paso a paso (30 min):** <https://youtu.be/zCXiJtlc1yE>. Cómo lo hice yo y cómo te recomiendo
+hacerlo a ti.
+
 **El gas trazador en una línea:** se mete en la tubería una mezcla de nitrógeno con un poco de hidrógeno; por donde
 el tubo está roto, el gas sale y sube a través del piso, y arriba el detector lo «huele».
 
@@ -384,7 +387,8 @@ con las fuentes, lee [docs/por-que-asi.md](docs/por-que-asi.md).
 ## Créditos
 
 - Idea, prototipo de 2023 y pruebas: Luca Andrea Maccarri. El video del primer prototipo:
-  <https://www.youtube.com/watch?v=e2np8K_9SdU>.
+  <https://www.youtube.com/watch?v=e2np8K_9SdU>. El video paso a paso de esta versión:
+  <https://youtu.be/zCXiJtlc1yE>.
 - La versión 3 del programa, los dibujos y las guías los preparé con ayuda de inteligencia artificial. Lo que probé
   en mi detector está dicho así en cada parte; la forma recomendada de conectar el sensor y la energía todavía no la
   monté en mi aparato.
