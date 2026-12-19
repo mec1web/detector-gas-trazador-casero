@@ -17,7 +17,7 @@
       (la librería ITEADLIB_Arduino_Nextion v0.7.0 usa Serial2 a 9600, ver su NexConfig.h)
     - Bomba de aire de 5 V que aspira por la sonda y lleva el aire al sensor (no la controla el programa)
     - Dos baterías 18650 en una placa con protección y salida de 5 V
-    - Opcional: zumbador pasivo -> GPIO 25 (y GND)
+    - Opcional: zumbador pasivo: el + al GPIO 25, con una resistencia de 100 Ω en el medio; el - a GND
     - Botón BOOT de la placa (GPIO 0) para volver a poner el cero en aire limpio
 
   Qué cambia respecto a la v2.0:

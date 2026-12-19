@@ -22,7 +22,8 @@ tienda. Antes de comprar, lee en cada pieza lo que dice «Revisa antes de compra
 | 12 | Caja del aparato | Caja de plástico para proyectos | 1 |
 | 13 | Cables | Dupont + cable de 22 AWG rojo y negro | 1 juego |
 | 14 | Zumbador *(opcional)* | Zumbador pasivo + resistencia de 100 Ω | 1 + 1 |
-| 15 | Herramientas | Ver la lista al final | — |
+| 15 | Ventilador *(opcional)* | 25 × 25 mm, 5 V, sin escobillas, 2 cables | 1 |
+| 16 | Herramientas | Ver la lista al final | — |
 
 ## 1. ESP32 DevKit V1 (30 pines)
 
@@ -216,7 +217,16 @@ Estas resistencias solo hacen falta si armas la versión recomendada, con el sen
 - **Revisa antes de comprar:** que sea **pasivo**: el programa cambia el tono, y un zumbador activo suena siempre
   igual. Hay anuncios que venden los dos: elige «pasivo» («passive»).
 
-## 15. Herramientas
+## 15. Ventilador *(opcional)*
+
+- **Modelo:** ventilador de **25 × 25 mm**, **5 V**, **sin escobillas** (*brushless*), de 2 cables.
+- **Cantidad:** 1.
+- **Para qué sirve:** saca el aire caliente de la caja. Va por dentro, en la fila de agujeros de arriba, soplando
+  hacia afuera. El rojo a los 5 V, después del interruptor, y el negro a GND: así se prende y se apaga con el
+  aparato (dibujo [18-ventilacion](esquemas/18-ventilacion.png)).
+- **Revisa antes de comprar:** que sea de **5 V**: los de esta medida también se venden de 12 V.
+
+## 16. Herramientas
 
 - Cautín (soldador) y soldadura de estaño.
 - Multímetro: para medir las baterías, la salida de 5 V y, en la versión recomendada, el divisor de tensión.

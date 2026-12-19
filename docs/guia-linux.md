@@ -1,6 +1,7 @@
 # Guía paso a paso en Linux
 
-Así lo hice en mi computadora con Ubuntu, sin Arduino IDE y casi sin Windows. Cada paso dice qué se hace y por qué.
+Así lo hice en mi computadora con Linux Mint (basado en Ubuntu), sin Arduino IDE y casi sin Windows. Cada paso dice
+qué se hace y por qué.
 Si prefieres Arduino IDE, también existe para Linux y los pasos son los de la [guía de Windows](guia-windows.md).
 
 ## 1. Hablar con la ESP32 y con la pantalla por USB
